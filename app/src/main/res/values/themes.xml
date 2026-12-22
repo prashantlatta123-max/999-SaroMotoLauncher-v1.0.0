@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SaroMoto.Base" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="colorPrimary">@color/sm_accent_blue</item>
+    </style>
+
+    <style name="Theme.SaroMoto.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/sm_accent_blue</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnSurface">@color/sm_light_text</item>
+        <item name="android:windowBackground">@color/sm_light_bg</item>
+        <item name="android:statusBarColor">@color/sm_light_bg</item>
+        <item name="android:navigationBarColor">@color/sm_light_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="smSurface">@color/sm_light_bg</item>
+        <item name="smSurfaceCard">@color/sm_light_card</item>
+        <item name="smHairline">@color/sm_light_line</item>
+        <item name="smTextSecondary">@color/sm_light_sub</item>
+        <item name="smDockBg">@color/sm_light_dock</item>
+    </style>
+
+    <style name="Theme.SaroMoto.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/sm_accent_blue_dark</item>
+        <item name="colorOnPrimary">#0B0F19</item>
+        <item name="colorOnSurface">@color/sm_dark_text</item>
+        <item name="android:windowBackground">@color/sm_dark_bg</item>
+        <item name="android:statusBarColor">@color/sm_dark_bg</item>
+        <item name="android:navigationBarColor">@color/sm_dark_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="smSurface">@color/sm_dark_bg</item>
+        <item name="smSurfaceCard">@color/sm_dark_card</item>
+        <item name="smHairline">@color/sm_dark_line</item>
+        <item name="smTextSecondary">@color/sm_dark_sub</item>
+        <item name="smDockBg">@color/sm_dark_dock</item>
+    </style>
+
+    <style name="Theme.SaroMoto.Amoled" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/sm_accent_blue_dark</item>
+        <item name="colorOnPrimary">#0B0F19</item>
+        <item name="colorOnSurface">@color/sm_amoled_text</item>
+        <item name="android:windowBackground">@color/sm_amoled_bg</item>
+        <item name="android:statusBarColor">@color/sm_amoled_bg</item>
+        <item name="android:navigationBarColor">@color/sm_amoled_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="smSurface">@color/sm_amoled_bg</item>
+        <item name="smSurfaceCard">@color/sm_amoled_card</item>
+        <item name="smHairline">@color/sm_amoled_line</item>
+        <item name="smTextSecondary">@color/sm_amoled_sub</item>
+        <item name="smDockBg">@color/sm_amoled_dock</item>
+    </style>
+
+    <style name="Theme.SaroMoto.Home" parent="Theme.SaroMoto.Amoled">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.SaroMoto.Home.Light" parent="Theme.SaroMoto.Light">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

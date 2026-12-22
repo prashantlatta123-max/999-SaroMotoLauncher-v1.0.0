@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sm_light_bg">#FFFFFF</color>
+    <color name="sm_light_card">#F3F4F6</color>
+    <color name="sm_light_line">#E5E7EB</color>
+    <color name="sm_light_text">#111827</color>
+    <color name="sm_light_sub">#6B7280</color>
+    <color name="sm_light_dock">#CCFFFFFF</color>
+
+    <color name="sm_dark_bg">#121214</color>
+    <color name="sm_dark_card">#1E1E22</color>
+    <color name="sm_dark_line">#2D2D33</color>
+    <color name="sm_dark_text">#F3F4F6</color>
+    <color name="sm_dark_sub">#9CA3AF</color>
+    <color name="sm_dark_dock">#B31E1E22</color>
+
+    <color name="sm_amoled_bg">#000000</color>
+    <color name="sm_amoled_card">#121214</color>
+    <color name="sm_amoled_line">#222226</color>
+    <color name="sm_amoled_text">#F8FAFC</color>
+    <color name="sm_amoled_sub">#94A3B8</color>
+    <color name="sm_amoled_dock">#B3121214</color>
+
+    <color name="sm_accent_blue">#3B82F6</color>
+    <color name="sm_accent_blue_dark">#60A5FA</color>
+    <color name="sm_danger">#EF4444</color>
+    <color name="sm_warning_bg">#33F59E0B</color>
+    <color name="sm_transparent">#00000000</color>
+</resources>

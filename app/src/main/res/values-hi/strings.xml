@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaroMoto</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="search_settings">सेटिंग्स खोजें</string>
+    <string name="search_apps_hint">ऐप्स, गणित, !g, !y खोजें…</string>
+    <string name="edit_individual_apps">हर ऐप को अलग एडिट करें</string>
+    <string name="hidden_vault">हिडन ऐप्स वॉल्ट</string>
+    <string name="about_title">जानकारी</string>
+    <string name="accessibility_service_label">SaroMoto जेस्चर</string>
+    <string name="accessibility_service_desc">केवल फिंगरप्रिंट-सेफ डबल-टैप लॉक और नोटिफिकेशन पैनल के लिए।</string>
+    <string name="notification_listener_label">SaroMoto बैज</string>
+    <string name="safe_mode_banner">सेफ मोड चालू है — डिफॉल्ट आइकन लागू किए गए हैं।</string>
+
+    <string name="cat_look">लुक और थीम</string>
+    <string name="cat_look_sub">लाइट / AMOLED ब्लैक, प्रोफाइल, वॉलपेपर</string>
+    <string name="cat_icons">आइकन और लेबल</string>
+    <string name="cat_icons_sub">आइकन पैक, शेप, साइज़, हर ऐप एडिटिंग</string>
+    <string name="cat_home">होम स्क्रीन</string>
+    <string name="cat_home_sub">ग्रिड, स्पेसिंग, डॉक, लेआउट लॉक, ट्रांज़िशन</string>
+    <string name="cat_drawer">ऐप ड्रॉअर</string>
+    <string name="cat_drawer_sub">लेआउट, टैब्स, सर्च बार, सॉर्टिंग, ब्लर</string>
+    <string name="cat_gestures">जेस्चर और एक्शन</string>
+    <string name="cat_gestures_sub">डबल-टैप, स्वाइप, पिंच, शॉर्टकट्स</string>
+    <string name="cat_smart">स्मार्ट फीचर्स</string>
+    <string name="cat_smart_sub">At a Glance, बैज, शेल्फ, फोकस मोड</string>
+    <string name="cat_privacy">प्राइवेसी और हिडन ऐप्स</string>
+    <string name="cat_privacy_sub">वॉल्ट, फिंगरप्रिंट लॉक, पॉज़्ड ऐप्स</string>
+    <string name="cat_system">सिस्टम और परफॉरमेंस</string>
+    <string name="cat_system_sub">हैप्टिक्स, एनीमेशन, बैटरी सेवर, भाषा</string>
+    <string name="cat_backup">बैकअप और रीसेट</string>
+    <string name="cat_backup_sub">अनडू, JSON बैकअप, प्रीसेट शेयर कोड</string>
+    <string name="cat_about_sub">SAROTECH • प्रशांत लट्टा • डायग्नोस्टिक्स</string>
+
+    <string name="shelf_title">पर्सनल शेल्फ</string>
+    <string name="shelf_notes_hint">क्विक ऑफलाइन नोट (ऑटो-सेव)…</string>
+    <string name="shelf_focus_mode">फोकस मोड</string>
+    <string name="shelf_ram_label">मेमोरी</string>
+    <string name="shelf_storage_label">स्टोरेज</string>
+    <string name="drawer_no_results">कोई ऐप नहीं मिला</string>
+    <string name="vault_subtitle">हिडन ऐप्स खोलने के लिए फिंगरप्रिंट लगाएं</string>
+    <string name="vault_empty">अभी कोई ऐप हाइड नहीं है। ऐप दबाकर Edit से हाइड करें।</string>
+</resources>

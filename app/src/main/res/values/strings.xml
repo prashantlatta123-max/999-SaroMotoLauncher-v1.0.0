@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaroMoto</string>
+    <string name="settings_title">Settings</string>
+    <string name="search_settings">Search settings</string>
+    <string name="search_apps_hint">Search apps, math, !g, !y…</string>
+    <string name="edit_individual_apps">Edit individual apps</string>
+    <string name="hidden_vault">Hidden Apps Vault</string>
+    <string name="about_title">About</string>
+    <string name="accessibility_service_label">SaroMoto Gestures</string>
+    <string name="accessibility_service_desc">Used only for fingerprint-safe double-tap screen lock and swipe-down notification shade.</string>
+    <string name="notification_listener_label">SaroMoto Unread Badges</string>
+    <string name="safe_mode_banner">Safe Mode active — default icons restored. Tap to review.</string>
+
+    <string name="cat_look">Look &amp; Theme</string>
+    <string name="cat_look_sub">Light / AMOLED black, profiles, wallpapers</string>
+    <string name="cat_icons">Icons &amp; Labels</string>
+    <string name="cat_icons_sub">Icon pack, shapes, size, per-app editing</string>
+    <string name="cat_home">Home Screen</string>
+    <string name="cat_home_sub">Grid, spacing, dock, layout lock, transitions</string>
+    <string name="cat_drawer">App Drawer</string>
+    <string name="cat_drawer_sub">Layout, tabs, search bar, sorting, blur</string>
+    <string name="cat_gestures">Gestures &amp; Actions</string>
+    <string name="cat_gestures_sub">Double-tap, swipes, pinch, shortcuts</string>
+    <string name="cat_smart">Smart Features</string>
+    <string name="cat_smart_sub">At a Glance, badges, shelf, focus mode</string>
+    <string name="cat_privacy">Privacy &amp; Hidden Apps</string>
+    <string name="cat_privacy_sub">Vault, fingerprint lock, paused apps</string>
+    <string name="cat_system">System &amp; Performance</string>
+    <string name="cat_system_sub">Haptics, animations, battery saver, language</string>
+    <string name="cat_backup">Backup &amp; Reset</string>
+    <string name="cat_backup_sub">Undo, JSON export/import, preset share code</string>
+    <string name="cat_about_sub">SAROTECH • Prashant Latta • Diagnostics</string>
+
+    <string name="shelf_title">Personal Shelf</string>
+    <string name="shelf_notes_hint">Quick offline note (auto-saved)…</string>
+    <string name="shelf_focus_mode">Focus Mode</string>
+    <string name="shelf_ram_label">Memory</string>
+    <string name="shelf_storage_label">Storage</string>
+    <string name="drawer_no_results">No matching apps</string>
+    <string name="vault_subtitle">Authenticate to access hidden apps</string>
+    <string name="vault_empty">No hidden apps yet. Hide any app via long-press → Edit.</string>
+</resources>

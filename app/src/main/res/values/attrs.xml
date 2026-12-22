@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="smSurface" format="color" />
+    <attr name="smSurfaceCard" format="color" />
+    <attr name="smHairline" format="color" />
+    <attr name="smTextSecondary" format="color" />
+    <attr name="smDockBg" format="color" />
+</resources>
