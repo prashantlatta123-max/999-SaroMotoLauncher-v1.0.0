@@ -1,0 +1,63 @@
+name: Build SaroMoto Launcher APK
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout Source
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Ensure Android Debug Keystore
+        run: |
+          mkdir -p ~/.android
+          if [ ! -f ~/.android/debug.keystore ]; then
+            keytool -genkey -v -keystore ~/.android/debug.keystore \
+              -storepass android -alias androiddebugkey -keypass android \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=SAROTECH,C=IN"
+          fi
+
+      - name: Build Shrunk Release APK (Recommended)
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Build Debug APK
+        run: gradle assembleDebug --no-daemon --stacktrace
+
+      - name: Print APK Sizes
+        run: |
+          ls -lh app/build/outputs/apk/release/
+          ls -lh app/build/outputs/apk/debug/
+
+      - name: Upload Release APK (Recommended for Moto G31)
+        uses: actions/upload-artifact@v4
+        with:
+          name: SaroMoto-Launcher-Release-APK
+          path: app/build/outputs/apk/release/app-release.apk
+          retention-days: 30
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SaroMoto-Launcher-Debug-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
